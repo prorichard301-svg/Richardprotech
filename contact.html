@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Richard ProTech</title>
+<meta name="description" content="Tell Richard ProTech about your project and get a free quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html">Richard ProTech</a>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="about.html">About</a></li><li><a href="faq.html">FAQ</a></li><li><a class="btn" href="contact.html" aria-current="page">Get a free quote</a></li></ul>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="light phero"><div class="wrap"><h1>Contact us</h1><p>Share a few details about your project and we'll reply on WhatsApp with next steps and a quote.</p></div></section>
+<section class="dark"><div class="wrap contact">
+<div class="info"><h2>Let's talk about your project</h2>
+<p class="lead">The more detail you give, the more accurate your quote will be.</p>
+<!-- TODO: replace with your real email and number -->
+<a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a>
+<a href="https://wa.me/234XXXXXXXXXX">WhatsApp: +234 XXX XXX XXXX</a></div>
+<form id="form" novalidate>
+<div class="row"><label>Full name<input id="name" required autocomplete="name"></label><label>Email<input id="email" type="email" required autocomplete="email"></label></div>
+<div class="row"><label>Service<select id="service"><option>eCommerce store setup</option><option>Shopify design</option><option>WordPress website</option><option>Dropshipping store</option><option>SEO</option><option>Social media marketing</option><option>Other</option></select></label>
+<label>Budget<select id="budget"><option>Under $200</option><option>$200 - $500</option><option>$500 - $1,000</option><option>$1,000+</option></select></label></div>
+<label>Project details<textarea id="details" maxlength="500" required></textarea></label>
+<button class="btn" type="submit">Send on WhatsApp</button>
+<p class="note">This opens WhatsApp with your message ready to send.</p>
+<p id="msg" role="status"></p>
+</form></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="fcols">
+      <div><b>Richard ProTech</b>eCommerce websites and digital marketing for businesses that want to grow online.</div>
+      <div><b>Pages</b><a href="index.html">Home</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
+      <div><b>Get in touch</b><!-- TODO: replace with your real details --><a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a><a href="https://wa.me/234XXXXXXXXXX">WhatsApp: +234 XXX XXX XXXX</a><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">X</a></div>
+    </div>
+    <div class="copy">&copy; <span id="yr">2026</span> Richard ProTech. All rights reserved.</div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
