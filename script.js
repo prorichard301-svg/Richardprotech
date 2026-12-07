@@ -40,3 +40,16 @@ function waToggle(show) {
 waBtn.addEventListener("click", function () { waToggle(waPanel.hidden); });
 document.getElementById("waClose").addEventListener("click", function () { waToggle(false); });
 document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !waPanel.hidden) waToggle(false); });
+
+// Services dropdown (touch and keyboard)
+var sub = document.querySelector(".has-sub"), subBtn = document.querySelector(".sub-toggle");
+if (sub && subBtn) {
+  var closeSub = function () { sub.classList.remove("open"); subBtn.setAttribute("aria-expanded", "false"); };
+  subBtn.addEventListener("click", function (e) {
+    e.stopPropagation();
+    var o = sub.classList.toggle("open");
+    subBtn.setAttribute("aria-expanded", o);
+  });
+  document.addEventListener("click", function (e) { if (!sub.contains(e.target)) closeSub(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeSub(); });
+}
