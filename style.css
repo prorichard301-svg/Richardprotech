@@ -228,3 +228,24 @@ a.cell{display:block;text-decoration:none;color:inherit}
   nav .has-sub.open ul.sub{display:flex}
   .more.right{text-align:left}
 }
+
+/* home split section, round team photos, FAQ groups */
+.split{display:grid;grid-template-columns:1.2fr 1fr;gap:64px;align-items:stretch}
+.splitimg{height:100%}
+.split .teamimg{margin:0;width:100%;height:100%;min-height:380px;object-fit:cover}
+.splittxt h2{font-size:clamp(1.9rem,3.4vw,2.7rem)}
+.splittxt>p:not(.more){margin-bottom:28px}
+.split ul{list-style:none;border-top:2px solid var(--b)}
+.split li{padding:15px 0;border-bottom:1px solid var(--g2);font-weight:500}
+.split .more{margin-top:32px}
+.tphoto{width:min(190px,72%);margin:30px auto 0;aspect-ratio:1/1;border-radius:50%;border:2px solid var(--b)}
+.tt{text-align:center;padding:20px 20px 26px}
+.faqgroup{margin-top:56px}
+.faqgroup:first-child{margin-top:0}
+.faqgroup h2{font-size:1.6rem;margin-bottom:14px}
+@media(max-width:860px){
+  .split{grid-template-columns:1fr;gap:36px}
+  .splittxt{order:-1}
+  .split .teamimg{height:auto;min-height:0}
+  .faqgroup{margin-top:44px}
+}
